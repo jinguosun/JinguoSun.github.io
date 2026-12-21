@@ -5,6 +5,11 @@ category: manuscripts
 permalink: /publication/2024-07-24-N-Sebastian-CE
 excerpt: # "This paper is about the number 1. The number 2 is left for future work."
 date: 2024-07-24
+online_date: "2024-07-24"
+publication_year: 2024
+accepted_date: "2024-07-12"
+last_modified_at: "2026-12-21"
+citation_authors: ["Sebastian Nilsson", "David Sanned", "Adrian Roth", "Jinguo Sun", "Edouard Berrocal", "Mattias Richter", "Andreas Ehn"]
 venue: "Communications Engineering"
 slidesurl: # "http://academicpages.github.io/files/slides1.pdf"
 paperurl: "https://doi.org/10.1038/s44172-024-00250-z" # 'http://academicpages.github.io/files/paper1.pdf'

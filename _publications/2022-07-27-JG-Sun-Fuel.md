@@ -4,7 +4,11 @@ collection: publications
 category: manuscripts
 permalink: /publication/2022-07-27-JG-Sun-EF
 excerpt: # "This paper is about the number 1. The number 2 is left for future work."
-date: 2022-07-27
+date: 2022-07-27  # Sorting only. First online date unverified.
+publication_year: 2022
+accepted_date: "2022-07-19"
+last_modified_at: "2026-12-21"
+citation_authors: ["Jinguo Sun", "Wei Cui", "Yong Tang", "Chengdong Kong", "Shuiqing Li"]
 venue: "Fuel"
 slidesurl: # "http://academicpages.github.io/files/slides1.pdf"
 paperurl: "https://doi.org/10.1016/j.fuel.2022.125372" # 'http://academicpages.github.io/files/paper1.pdf'

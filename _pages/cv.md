@@ -3,6 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+last_modified_at: "2026-12-21"
 redirect_from:
   - /resume
 ---
@@ -47,7 +48,13 @@ redirect_from:
 
 # Publications
 
-  <ul>{% for post in site.publications reversed %}
+{% comment %}Jekyll sorts by date within each year. Conference entries use their event year.{% endcomment %}
+{% assign years = site.publications | group_by_exp: "paper", "paper.publication_year | default: paper.date | append: '' | slice: 0, 4" | sort: "name" %}
+{% assign papers = "" | split: "" %}
+{% for year in years %}
+  {% assign papers = papers | concat: year.items %}
+{% endfor %}
+  <ul>{% for post in papers reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   

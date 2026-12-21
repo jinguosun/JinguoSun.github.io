@@ -3,6 +3,7 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+last_modified_at: "2026-12-21"
 ---
 
 {% if site.author.googlescholar %}
@@ -11,11 +12,16 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
+{% comment %}Jekyll sorts by date within each year. Conference entries use their event year.{% endcomment %}
+{% assign years = site.publications | group_by_exp: "paper", "paper.publication_year | default: paper.date | append: '' | slice: 0, 4" | sort: "name" %}
+{% assign papers = "" | split: "" %}
+{% for year in years %}
+  {% assign papers = papers | concat: year.items %}
+{% endfor %}
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
+    {% for post in papers reversed %}
       {% if post.category != category[0] %}
         {% continue %}
       {% endif %}
@@ -27,7 +33,7 @@ author_profile: true
     {% endfor %}
   {% endfor %}
 {% else %}
-  {% for post in site.publications reversed %}
+  {% for post in papers reversed %}
     {% include archive-single.html %}
   {% endfor %}
 {% endif %}

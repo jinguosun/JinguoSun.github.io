@@ -5,6 +5,11 @@ category: manuscripts
 permalink: /publication/2025-03-17-JG-Sun-PSST
 excerpt: # "This paper is about the number 1. The number 2 is left for future work."
 date: 2025-03-17
+online_date: "2025-03-17"
+publication_year: 2025
+accepted_date: "2025-03-06"
+last_modified_at: "2026-12-21"
+citation_authors: ["Jinguo Sun", "Sebastian Nilsson", "Jonas Ravelid", "Yupan Bao", "Andreas Ehn"]
 venue: "Plasma Sources Science and Technology"
 slidesurl: # "http://academicpages.github.io/files/slides1.pdf"
 paperurl: "https://doi.org/10.1088/1361-6595/adbd70" # 'http://academicpages.github.io/files/paper1.pdf'

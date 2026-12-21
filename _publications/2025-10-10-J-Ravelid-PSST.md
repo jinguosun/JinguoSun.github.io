@@ -5,6 +5,11 @@ category: manuscripts
 permalink: /publication/2025-10-10-J-Ravelid-PSST
 excerpt: # "This paper is about the number 1. The number 2 is left for future work."
 date: 2025-10-10
+online_date: "2025-10-10"
+publication_year: 2025
+accepted_date: "2025-09-16"
+last_modified_at: "2026-12-21"
+citation_authors: ["Jonas Ravelid", "Jinguo Sun", "Vassily Kornienko", "Alexander A. Konnov", "Elias Kristensson", "Yupan Bao", "Andreas Ehn"]
 venue: "Plasma Sources Science and Technology"
 slidesurl: # "http://academicpages.github.io/files/slides1.pdf"
 paperurl: "https://doi.org/10.1088/1361-6595/ae0760" # 'http://academicpages.github.io/files/paper1.pdf'

@@ -5,6 +5,11 @@ category: manuscripts
 permalink: /publication/2023-02-24-JG-Sun-AECS
 excerpt: # "This paper is about the number 1. The number 2 is left for future work."
 date: 2023-02-24
+online_date: "2023-02-24"
+publication_year: 2023
+accepted_date: "2023-02-16"
+last_modified_at: "2026-12-21"
+citation_authors: ["Jinguo Sun", "Hu Wu", "Yong Tang", "Chengdong Kong", "Shuiqing Li"]
 venue: "Applications in Energy and Combustion Science"
 slidesurl: # "http://academicpages.github.io/files/slides1.pdf"
 paperurl: "https://doi.org/10.1016/j.jaecs.2023.100122" # 'http://academicpages.github.io/files/paper1.pdf'

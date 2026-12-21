@@ -4,7 +4,12 @@ collection: publications
 category: manuscripts
 permalink: /publication/2024-07-25-S-Taylor-Langmuir
 excerpt: # "This paper is about the number 1. The number 2 is left for future work."
-date: 2024-07-25
+date: 2024-06-25
+online_date: "2024-06-25"
+publication_year: 2024
+accepted_date: "2024-06-10"
+last_modified_at: "2026-12-21"
+citation_authors: ["Sam Taylor", "Filip Hallböök", "Robert H. Temperton", "Jinguo Sun", "Lisa Rämisch", "Sabrina Maria Gericke", "Andreas Ehn", "Johan Zetterberg", "Sara Blomberg"]
 venue: "Langmuir"
 slidesurl: # "http://academicpages.github.io/files/slides1.pdf"
 paperurl: "https://doi.org/10.1021/acs.langmuir.4c01102" # 'http://academicpages.github.io/files/paper1.pdf'
