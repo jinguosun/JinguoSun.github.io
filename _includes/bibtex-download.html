@@ -28,11 +28,12 @@ Recommended citation:
 {% if paper.slidesurl %}<a href="{{ paper.slidesurl | escape_once }}">Download Slides</a> |{% endif %}
 
 {% comment %}Protect the title's capitalisation and keep article identifiers distinct from page ranges.{% endcomment %}
-{% assign bib_title = paper_title | strip_html | strip_newlines | replace: '&', '\&' | replace: '–', '--' %}
-{% assign bib_venue = paper.venue | replace: '&', '\&' %}
-{% capture bibtex %}@{{ entry_type }}{{ '{' }}{{ record.key }},
+{% assign bib_title = paper_title | strip_html | strip_newlines | split: '&' | join: '\&' | replace: '–', '--' | prepend: '{' | append: '}' %}
+{% assign bib_venue = paper.venue | split: '&' | join: '\&' %}
+{% assign bib_type = entry_type | append: '{' %}
+{% capture bibtex %}@{{ bib_type }}{{ record.key }},
   author = "{{ paper_authors | join: ' and ' }}",
-  title = "{{ bib_title | prepend: '{' | append: '}' }}",
+  title = "{{ bib_title }}",
 {% if entry_type == "inproceedings" %}  booktitle = "{{ bib_venue }}",
   address = "{{ record.address }}",
 {% else %}  journal = "{{ bib_venue }}",
