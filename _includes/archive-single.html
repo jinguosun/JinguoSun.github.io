@@ -6,10 +6,17 @@
   {% assign teaser = site.teaser %}
 {% endif %}
 
+{% assign item_title = post.title %}
+{% if post.collection == "publications" %}
+  {% assign publication_id = post.url | split: "/" | last %}
+  {% assign post_details = site.data.publication_details[publication_id] %}
+  {% assign item_title = post_details.title | default: post.title %}
+{% endif %}
+
 {% if post.id %}
-  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
+  {% assign title = item_title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
-  {% assign title = post.title %}
+  {% assign title = item_title %}
 {% endif %}
 
 <div class="{{ include.type | default: "list" }}__item">
@@ -53,7 +60,9 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
-    {% if post.citation and post.paperurl and post.slidesurl %}
+    {% if post.collection == "publications" and post_details.key %}
+      <p>{% include bibtex-download.html paper=post details=post_details %}</p>
+    {% elsif post.citation and post.paperurl and post.slidesurl %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a></p>
     {% elsif post.citation and post.paperurl %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a></p>

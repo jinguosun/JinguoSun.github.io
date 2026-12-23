@@ -1,0 +1,49 @@
+{% comment %}Use the same publication record for the visible citation and the UTF-8 download.{% endcomment %}
+{% assign paper = include.paper %}
+{% assign record = include.details %}
+{% assign paper_title = record.title | default: paper.title %}
+{% assign paper_authors = record.authors | default: paper.citation_authors %}
+{% assign event_year = paper.date | date: "%Y" %}
+{% assign paper_year = paper.publication_year | default: event_year %}
+
+Recommended citation:
+{% if paper.category == "conferences" %}
+  {% assign entry_type = "inproceedings" %}
+  {{ paper.citation }}
+{% else %}
+  {% assign entry_type = "article" %}
+  {% for name in paper_authors -%}
+    {% assign marked_name = name | append: "*" -%}
+    {{ name | escape }}{% if paper.citation contains marked_name %}*{% endif %}{% if forloop.last %}.{% else %}, {% endif %}
+  {%- endfor %}
+  {{ paper_title }}.
+  <i>{{ paper.venue | escape_once }}</i>{% if record.language %} (in {{ record.language | escape }}){% endif %}
+  {{ record.volume }}{% if record.issue %}({{ record.issue | replace: "-", "–" }}){% endif %}
+  ({{ paper_year }}), {% if record.article_number %}{{ record.article_number }}{% else %}{{ record.first_page }}–{{ record.last_page }}{% endif %}.
+{% endif %}
+<br />
+{% if paper.paperurl and paper.paperurl != "#" %}
+  <a href="{{ paper.paperurl | escape_once }}">{% if paper.paperurl contains "https://doi.org/" %}View article{% else %}Download Paper{% endif %}</a> |
+{% endif %}
+{% if paper.slidesurl %}<a href="{{ paper.slidesurl | escape_once }}">Download Slides</a> |{% endif %}
+
+{% comment %}Protect the title's capitalisation and keep article identifiers distinct from page ranges.{% endcomment %}
+{% assign bib_title = paper_title | strip_html | strip_newlines | replace: '&', '\&' | replace: '–', '--' %}
+{% assign bib_venue = paper.venue | replace: '&', '\&' %}
+{% capture bibtex %}@{{ entry_type }}{{ '{' }}{{ record.key }},
+  author = "{{ paper_authors | join: ' and ' }}",
+  title = "{{ bib_title | prepend: '{' | append: '}' }}",
+{% if entry_type == "inproceedings" %}  booktitle = "{{ bib_venue }}",
+  address = "{{ record.address }}",
+{% else %}  journal = "{{ bib_venue }}",
+  volume = "{{ record.volume }}",
+{% if record.issue %}  number = "{{ record.issue | replace: '-', '--' }}",
+{% endif %}{% if record.first_page %}  pages = "{{ record.first_page }}--{{ record.last_page }}",
+{% elsif record.article_number %}  eid = "{{ record.article_number }}",
+{% endif %}{% if record.language %}  language = "{{ record.language }}",
+{% endif %}{% endif %}{% if paper.paperurl contains "https://doi.org/" %}  doi = "{{ paper.paperurl | remove_first: 'https://doi.org/' }}",
+{% endif %}{% if paper.paperurl and paper.paperurl != "#" %}  url = "{{ paper.paperurl }}",
+{% endif %}  year = "{{ paper_year }}"
+}
+{% endcapture %}
+<a download="{{ record.key }}.bib" href="data:application/x-bibtex;charset=utf-8,{{ bibtex | url_encode | replace: '+', '%20' }}" aria-label="Download BibTeX for {{ paper_title | strip_html | escape_once }}">Download BibTeX</a>

@@ -1,0 +1,228 @@
+{
+  "2019-07-01-JG-Sun-12ASPACC": {
+    "key": "Sun2019SwirlDynamics",
+    "authors": [
+      "Jinguo Sun",
+      "Wei Cui",
+      "Shuiqing Li"
+    ],
+    "address": "Fukuoka, Japan"
+  },
+  "2020-09-15-JG-Sun-PCI": {
+    "key": "Sun2021HeatFlux",
+    "volume": "38",
+    "issue": "2",
+    "first_page": "2305",
+    "last_page": "2314"
+  },
+  "2020-09-21-JG-Sun-PCI": {
+    "key": "Sun2021GlidingArc",
+    "volume": "38",
+    "issue": "4",
+    "first_page": "6733",
+    "last_page": "6741"
+  },
+  "2021-05-19-Y-Tang-CNF": {
+    "key": "Tang2021Flammability",
+    "volume": "231",
+    "article_number": "111483"
+  },
+  "2021-12-05-H-Wu-13ASPACC": {
+    "key": "Wu2021FlowPulsations",
+    "authors": [
+      "Hu Wu",
+      "Jinguo Sun",
+      "Shaolong Li",
+      "Yong Tang",
+      "Wei Cui",
+      "Shuiqing Li"
+    ],
+    "address": "Abu Dhabi, United Arab Emirates"
+  },
+  "2022-01-25-YP-Yang-EF": {
+    "key": "Yang2022MixingStrategy",
+    "title": "Reducing NO<sub>x</sub> emission of swirl-stabilized ammonia/methane tubular flames through a fuel-oxidizer mixing strategy",
+    "volume": "36",
+    "issue": "4",
+    "first_page": "2277",
+    "last_page": "2287"
+  },
+  "2022-07-14-JG-Sun-EF": {
+    "key": "Sun2022SwirlCombustor",
+    "volume": "36",
+    "issue": "15",
+    "first_page": "8520",
+    "last_page": "8527"
+  },
+  "2022-07-27-JG-Sun-EF": {
+    "key": "Sun2022InletPulsation",
+    "authors": [
+      "Jinguo Sun",
+      "Wei Cui",
+      "Yong Tang",
+      "Chendong Kong",
+      "Shuiqing Li"
+    ],
+    "volume": "328",
+    "article_number": "125372"
+  },
+  "2022-08-01-JG-Sun-JET": {
+    "key": "Sun2022SwirlFlames",
+    "volume": "43",
+    "issue": "8",
+    "first_page": "2234",
+    "last_page": "2241",
+    "language": "Chinese"
+  },
+  "2023-02-24-JG-Sun-AECS": {
+    "key": "Sun2023Blowout",
+    "volume": "14",
+    "article_number": "100122",
+    "license": "by-nc-nd",
+    "abstract": "The present work investigates blowout dynamics of premixed swirl flames under low-frequency high-amplitude flow pulsations from the fuel feedline, and applies microsecond repetitively pulsed discharges with extremely-low power consumption to precisely control the stability of pulsating flames. First, both positive and negative fuel pulsations deteriorate the flame stability, causing much-narrowed lean blowout regimes. The fuel pulsation causes the flame to remain at the fuel-lean condition for a long period of time, which is considered to be the main cause of flame blowout. The flame response can be further explained by the convection process of the equivalence ratio oscillation. Secondly, the microsecond pulsed discharge with the same repetition rate as the fuel pulsation is used to alter the lean blowout via thermal, kinetic, and hydrodynamics effects. More importantly, the time delay between the discharge pulse and the fuel pulsation determines whether the plasma has an enhancement effect or not. It is found that the discharge prior to the convection of the equivalence ratio pulsation reaches the optimal effectiveness for flame stabilization, extending the blowout limit by approximately 10%. Finally, the lean blowout limit can be continuously extended with the increasing discharge repetition rate until saturation."
+  },
+  "2023-05-21-J-Ravelid-25ISPC": {
+    "key": "Ravelid2023AtomicOxygen",
+    "authors": [
+      "Jonas Ravelid",
+      "Jinguo Sun",
+      "Vassily Kornienko",
+      "Yupan Bao",
+      "Elias Kristensson",
+      "Andreas Ehn"
+    ],
+    "address": "Kyoto, Japan"
+  },
+  "2023-05-21-JG-Sun-25ISPC": {
+    "key": "Sun2023EmissionSpectroscopy",
+    "authors": [
+      "Jinguo Sun",
+      "Yupan Bao",
+      "Jonas Ravelid",
+      "Andreas Ehn"
+    ],
+    "address": "Kyoto, Japan"
+  },
+  "2023-09-09-YP-Bao-AECS": {
+    "key": "Bao2023FlatFlame",
+    "volume": "16",
+    "article_number": "100198",
+    "license": "by",
+    "abstract": "Successful implementation of plasma-assisted combustion in applied thermal processes heavily relies on how the plasma can be formed as it interacts with the reactive flow and what the effects are of such a plasma on the combustion process. The current study is an experimental investigation of a plasma-assisted lifted flat methane-air flame by a nanosecond pulsed discharge at atmospheric pressure. The nanosecond pulsed discharge, with a pulse duration of 4 ns and an amplitude of 30 kV to 50 kV, is used to stimulate the flame with a repetition rate of 1 Hz. The flame/plasma interactions are investigated with electrical and optical/laser diagnostics to study plasma-formation and its effect on the temperatures and formaldehyde formation. The flame speed seems to be accelerated for tens of milliseconds after the plasma stimulation, without noticeable gas temperature increase at the flame front and in the post-flame region. Formaldehyde is formed in the unburnt region while there is a slight increase in formaldehyde signal in the preheat zone. These results show that a volumetric effect of plasma-assisted combustion can be achieved with a short nanosecond plasma from a single excitation."
+  },
+  "2024-03-21-JG-Sun-CNF": {
+    "key": "Sun2024EmissionSpectroscopy",
+    "volume": "263",
+    "article_number": "113400",
+    "license": "by",
+    "abstract": "This work investigates the effects of atmospheric-pressure nanosecond (ns) pulsed plasma discharges on NH₃/air flames using optical emission spectroscopy (OES). Firstly, spatially-resolved OES in the 200–800 nm range of NH₃/air flames with and without discharges are presented to identify the plasma-induced excited species (such as N₂* and H*). Then, time-resolved OES with ns timescale resolution are achieved to illustrate the discharge dynamics using a statistical imaging strategy, which is specifically designed to overcome the timing jitter of the discharge. From the time-resolved spectra of excited N₂, the first and second emission events in NH₃/air flames with a time interval of 80 ns are revealed, and each exhibits a profile with two exponential decays. Furthermore, spatial- and time-resolved rotational and vibrational temperatures are derived from the spectral fitting of N₂(C→B) to quantify the thermal effects of ns plasmas, thus revealing the ultrafast and slow gas heating processes. In addition, the electron number density along the flame is obtained from the intense Hα line, which locally reaches up to 1 × 10¹⁷ cm⁻³. Besides, the spatial-resolved Hα line intensity suggests that the flame chemistry does not directly affect, but the discharge dominates the production of the atomic hydrogen. It provides insight into the kinetic effects of ns pulsed discharge on NH₃ combustion enhancement."
+  },
+  "2024-05-30-JG-Sun-CNF": {
+    "key": "Sun2024SimultaneousLIF",
+    "volume": "266",
+    "article_number": "113529",
+    "license": "by",
+    "abstract": "In the emerging field of plasma-assisted ammonia (NH₃) combustion, the evolution of key intermediate species has rarely been reported. This work establishes a simultaneous measurement system of laser-induced fluorescence (LIF) for hydroxyl (OH) and quantitative two-photon-absorption LIF for atomic oxygen (O), to explore the OH and O dynamics in an NH₃/air flame affected by a nanosecond (ns) pulsed plasma discharge. Firstly, with the plasma on, the molar fraction of O is quantified to reach 8.7 × 10⁻³ in the burnt zone, about two orders of magnitude higher than that without plasma. In addition, the OH LIF signal intensity is four times higher, indicating a significant kinetic enhancement. Then, the spatial characteristics of OH and O are discussed and compared, showing remarkable discrepancy. The discrepancy between them indicates that O production is dominated by plasma kinetics, however, the OH production, primarily stemming from reactions between O and NH₃/H₂O, still depends on parameters associated with combustion kinetics. We further study the temporal dynamics of O and OH. It is concluded that O and OH peaks at 1.75 μs are mainly attributed to the pathway of quenching of the excited species. After that, O and OH start to decay but show significant differences between unburnt and burnt zones, which are characterized by a single-exponential decay and a bi-exponential decay, respectively. In the unburnt zone, the OH decay is much slower than the O decay due to the diverse pathways for OH production. In the burnt zone, the bi-exponential decay of O and OH can essentially be regarded as a process in which the NH₃/air reactive system reaches chemical equilibrium. At this stage, the impacts of the excited species from the plasma gradually diminish and combustion kinetics dominates alone."
+  },
+  "2024-07-05-JG-Sun-PCI": {
+    "key": "Sun2024AtomicOxygen",
+    "volume": "40",
+    "issue": "1-4",
+    "article_number": "105477",
+    "license": "by",
+    "abstract": "Atomic oxygen (O) is vital in plasma-assisted combustion, but its quantitative measurement is challenging and therefore rarely reported. This work performs femtosecond two-photon-absorption laser-induced fluorescence (fs-TALIF) imaging to quantify the dynamics of atomic oxygen production by a single nanosecond (ns) pulsed plasma discharge in an ammonia/air flame for the first time. First of all, the plasma kinetic enhancement is quantified by the plasma-produced O with a molar fraction of up to 2.8 × 10⁻³, which is at least one order higher than that in the flame without plasma. Then, the spatial distribution of O demonstrates significant differences between the unburnt and burnt zones, revealing the distinct mechanisms of O production in unburnt and burnt NH₃/air mixtures. Specifically, a new O region is formed in the burnt zone of the lean flame, which is probably mainly caused by the pathway of NO dissociation into O by the ns plasma. Furthermore, the temporal dynamics of O in different zones are discussed in-depth. In the unburnt zone, from the continuous increment of O after hundreds of ns following the ns discharge initiation, it can be seen that the relaxation of the excited nitrogen plays an equally important role in O production as the direct electron impact. Subsequently, O atoms in the unburnt zone exhibit an exponential decay, which is attributed to the formation of O₃ from O. Whereas, in the burnt zone, a bi-exponential decay of O is found for the first time. Such decay mainly results from the reaction between O and H₂O, which importantly, is a reaction to form OH radicals. The transition between decays is due to the formation of the O region in the unburnt zone and the dominance of the combustion kinetics in the post-plasma stage."
+  },
+  "2024-07-23-YP-Li-CNF": {
+    "key": "Li2024DualAnnularBurner",
+    "volume": "268",
+    "article_number": "113606"
+  },
+  "2024-07-24-N-Sebastian-CE": {
+    "key": "Nilsson2024GlidingArc",
+    "volume": "3",
+    "issue": "1",
+    "article_number": "103",
+    "license": "by",
+    "abstract": "Gliding arc plasmas, a versatile form of non-thermal plasma discharges, hold great promise for sustainable chemical conversion in electrified industrial applications. Their relatively high temperatures compared to other non-thermal plasmas, reactive species generation, and efficient energy transfer make them ideal for an energy-efficient society. However, plasma discharges are transient and complex 3D entities influenced by gas pressure, mixture, and power, posing challenges for in-situ measurements of chemical species and spatial dynamics. Here we demonstrate a combination of innovative approaches, providing a comprehensive view of discharges and their chemical surroundings by combining fluorescence lifetime imaging of hydroxyl (OH) radicals with optical emission 3D tomography. This reveals variations in OH radical distributions under different conditions and local variations in fluorescence quantum yield with high spatial resolution from a single laser shot. Our results and methodology offer a multidimensional platform for interdisciplinary research in plasma physics and chemistry."
+  },
+  "2024-07-25-S-Taylor-Langmuir": {
+    "key": "Taylor2024Photoelectron",
+    "volume": "40",
+    "issue": "27",
+    "first_page": "13950",
+    "last_page": "13956",
+    "license": "by",
+    "abstract": "The plasma-surface interface has sparked interest due to its potential of creating alternative reaction pathways not available in typical gas-surface reactions. Currently, there are a limited number of in situ studies investigating the plasma-surface interface, restricting the development of its application. Here, we report the use of in situ ambient pressure X-ray photoelectron spectroscopy in tandem with an optical spectrometer to characterize the hydrogen plasma's interaction with metal surfaces. Our results demonstrate the possibility to monitor changes on the metal foil surface in situ in a plasma environment. We observed an intermediate state from the metal oxide to an -OH species during the plasma environment, indicative of reactive hydrogen radicals at room temperature. Furthermore, the formation of metal-carbides in the hydrogen plasma environment was detected, a characteristic absent in gas and vacuum environments. These findings illustrate the significance of performing in situ investigations of the plasma-surface interface to better understand and utilize its ability to create reactive environments at low temperature."
+  },
+  "2024-07-26-C-Ruan-CNF": {
+    "key": "Ruan2024AluminumParticles",
+    "volume": "40",
+    "issue": "1-4",
+    "article_number": "105596",
+    "license": "by",
+    "abstract": "Micron-sized aluminum (Al) particles have recently been proposed as promising carbon-free energy carriers. To facilitate the application of micron-sized Al particles as fuel in practical energy generation system, this study experimentally investigates the underlying mechanisms of the ignition, stabilization and particle-particle collision in lifted Al particle cloud flames. High-resolution shadowgraphy and luminosity measurements at a frame rate of up to 50 kHz are implemented to reveal the transient dynamics involved in these processes. It is shown that small particles, e.g., with diameters less than 10 µm, ignite and combust further upstream than larger ones. This leads to the formation of massive and wide spreading hot Al₂O₃ smokes, which contributes to the ignition of particles with larger diameters (e.g., > 30 µm) downstream. The combustion of these large particles, in turn, promotes the ignition of adjacent particles through the deposition of hot Al₂O₃ product particles on the particle surfaces. This process then sustains the group combustion of Al particle cloud. Additionally, the critical interparticle distance that triggers the ignition of the cloud flame is estimated to be around 6.5 times the mean diameter of the fresh particles. This again suggests that the individually burning Al particles can have a much broader influence on the surrounding non-burning particles due to the wide spreading hot Al₂O₃ smokes. Moreover, the collision and the consecutive coalescence of two burning micron-sized Al particles are firstly studied. Interesting features, e.g., the contact of the two flame envelopes, the collision and coalescence of the Al droplet cores, the variations in the droplet velocity and flame envelope radius, are analyzed and discussed. A schematic model accounting for this process is also proposed."
+  },
+  "2025-03-01-YP-Bao-CNF": {
+    "key": "Bao2025DischargeFormation",
+    "volume": "275",
+    "article_number": "114075",
+    "license": "by",
+    "abstract": "Nanosecond pulsed discharges (NPD) have been extensively used in plasma-assisted combustion to stimulate combustion kinetics. Experimental measurement of the energy transfer processes in non-equilibrium plasma-assisted processes is extremely difficult, as the non-equilibrium plasma discharge involves numerous different species with transient and complex three-dimensional structures across various time scales. This paper is Part I of a systematic study of the dynamics of flat flames in a pin-to-pin NPD (4 ns FWHM, 30–50 kV, 1–5 Hz) at atmospheric pressure. For a comprehensive study of one single discharge, the plasma source is running at low frequencies to avoid pulse-to-pulse interactions. The plasma/flame interactions are accessed using laser-based diagnostics, combined with current/voltage measurements, optical emission spectroscopy, and high-speed videography. Particularly, Rayleigh scattering with Structured Laser Illumination Planar Imaging (SLIPI-RS) is applied with a spatial lock-in algorithm to minimize the interference from plasma emission and stray light problem. The current paper (Part I) details SLIPI-RS measurements and focuses on the discharge dynamics and gas temperature in a lean CH₄/air flame within the first 500 μs after the discharge stimulation. For a methane/air flame, a luminous and hot discharge channel was observed between the two electrodes with a shockwave on its edge. The plasma emission is dominated by the second positive band of nitrogen emission (C-B) and dies out within tens of nanoseconds, while the hot channel expands outwards to its maximum at 5 μs, when the shockwave is also observed to detach from the hot channel. Two-dimensional gas temperature map of the flame is calculated using SLIPI-RS until 500 μs after the discharge stimulation when discharge-induced turbulence starts dominating, while gas heating by shockwave is also analyzed using classical Rankine-Hugoniot relation. Temperatures acquired by both methods indicate that much more energy is deposited in the unburnt region of the flame. The dynamics from microseconds to milliseconds, with an emphasis on plasma effects on combustion and ignition enhancement, will be presented in Part II, for both CH₄/air flames and NH₃/air flames."
+  },
+  "2025-03-03-JG-Sun-CNF": {
+    "key": "Sun2025PlasmaAssistedCombustion",
+    "volume": "275",
+    "article_number": "114076",
+    "license": "by",
+    "abstract": "Understanding the flame dynamics in a nanosecond pulsed discharge (NPD) is imperative for the novel technology of plasma-assisted combustion. We conducted a systematic study on the dynamics of atmospheric NPD-assisted flames in single-pulse mode using Rayleigh scattering combined with structured illumination. The study is divided into two parts. Part I detailed the measurements and CH₄/air flame response within the first 500 μs after NPD initiation. In Part II, we extend the study from CH₄ to NH₃, focusing on the dynamics of both CH₄/air and NH₃/air flames across different timescales from nanoseconds to milliseconds. Results show that: (1) within the first 50 ns, the discharge is concentrated in the NH₃/air flame but more diffused and large-volume in the CH₄/air flame; (2) during 1–100 μs, for both flames, a shockwave is formed in the unburnt zone. Meanwhile, a heated gas channel causes a temperature rise in the burnt zone, and particularly, generates a flame kernel in the unburnt zone; (3) when t > 100 μs, plasma-induced turbulence and intense flame movement are observed. Furthermore, the essential differences between NH₃ and CH₄/air flames are revealed in both unburnt and burnt zones. In the unburnt zone, the plasma-induced flame kernel in CH₄/air flames lasts until even 20 ms, whilst for NH₃/air flames, the kernel extinguishes within 500 μs, suggesting a much weaker performance of NPD pulse on NH₃ ignition. In the burnt zone, the temperature rise of the NH₃/air flame is much smaller than that of the CH₄/air flame, indicating a weaker combustion enhancement. These discrepancies cannot be attributed solely to discharge or fuel properties but rather to the plasma-flame coupling. Combining with the discharge morphologies, it is further revealed that the plasma-flame coupling is weaker in NH₃/air flames compared to CH₄/air flames, pronouncing the role of CH radicals in the chemi-ionization process of CH₄/air mixtures. These findings open a promising avenue for advancing plasma-assisted combustion of NH₃ and CH₄."
+  },
+  "2025-03-11-ZY-Wu-CNF": {
+    "key": "Wu2025AluminumDroplets",
+    "volume": "275",
+    "article_number": "114103",
+    "license": "by",
+    "abstract": "Detailed characterization of the unsteady combustion behaviors of individual aluminum (Al) droplets is scarce, due to the experimental challenges in resolving the transient phenomena at the micrometer scale. In this work, we spatiotemporally elucidate the complex interplay, including droplet coalescence, eruption, and fragmentation, of individually burning Al droplets and alumina (Al₂O₃) products, in a hot H₂O/N₂/O₂ flow. Flame incandescence and droplet shadowgraphs are simultaneously imaged using two high-speed cameras, and the surface temperature evolution is tracked in separate measurements via high-speed two-color pyrometry imaging. Initially, the Al droplet burns in a symmetric phase, during which a visible flame sheet fully encapsulates the Al droplet. This is frequently followed by an unsteady asymmetric stage where the droplet locally breaks or entirely fragments. The transition from symmetric to asymmetric combustion is triggered by the coalescence of high-temperature Al₂O₃ satellite droplets with the parent Al core, forming a Janus droplet with two immiscible components (the Al₂O₃ cap and the Al core). This coalescence rapidly heats the interfacial surface to temperatures above the Al boiling point, causing a sharp increase in Al vapor pressure and high vaporization rates, i.e., Al vapor ejection. The ejection is driven by a temperature gradient between the Al₂O₃ cap and the contacted Al surface. The Janus droplet morphology is quantitatively analyzed to derive the interfacial tension between the liquid Al and Al₂O₃, enabling predictions of the droplet's cross-sectional geometry at various stages. Furthermore, ex-situ sample analysis shows that the eruption significantly enhances the formation of nanometer Al₂O₃ particles. These observations advance the understanding of the unsteady behaviors inherent to Al droplet combustion."
+  },
+  "2025-03-17-JG-Sun-PSST": {
+    "key": "Sun2025NitricOxide",
+    "volume": "34",
+    "issue": "3",
+    "article_number": "035011",
+    "license": "by",
+    "abstract": "Laser-induced fluorescence is a widely used non-invasive method for characterizing NOₓ emission, mostly in combustion applications, but also in many plasma facilities. Under the carbon-free prerequisite, non-thermal plasma-assisted combustion is a promising technology to address the low flammability issues of ammonia (NH₃) flames, but nitric oxide (NO) emission remains unknown. NO quantification in such plasma-flame environments is a daunting task due to largely unknown fluorescence quenching, which urgently drives this study. In this work, we map the NO fluorescence lifetime (τ) in an NH₃/air flame sustained in a nanosecond pulsed discharge (NPD) at various time delays. Firstly, in both burnt and unburnt zones, τ increases slightly in the first 2 μs after the discharge, and then almost remains constant. Secondly, the impact of NPD on τ differs between the burnt and unburnt zones. In the burnt zone, τ of NO exhibits a modest increase (less than 10%) compared to that without NPD pulses, which can be theoretically explained by the temperature rise (i.e. decreased number density) due to the NPD pulse. Besides, a shock front originates from the anode in the burnt zone and exhibits a dip in τ. This further supports the decisive role of number density in quenching of laser-excited NO(A). However, in the unburnt zone, where plasma-induced NO is primarily generated, within the measured 1–100 μs delay after the discharge, τ is unexpectedly long, twice that of the theoretical calculation. It might be attributed to the plasma-induced NH₃ decomposition and other excited radicals at low temperatures. These experimental findings clarify, for the first time, the impact of non-thermal NPD on NO(A) quenching, providing a foundation for quantitative analysis of NO in plasma applications."
+  },
+  "2025-10-10-J-Ravelid-PSST": {
+    "key": "Ravelid2025AmplitudeControl",
+    "volume": "34",
+    "issue": "10",
+    "article_number": "105010",
+    "license": "by",
+    "abstract": "Plasma-assisted technologies are rapidly advancing and are set to play a crucial role in the green transition. One challenge in this development, specifically tied to laser-based plasma diagnostics, is the presence of interfering plasma-induced emissions, such as the de-excitation of naturally excited species, which can complicate the detection of laser-induced signals. Successfully differentiating between the two would unlock new measurement possibilities within plasma and its applications. This paper presents an adaptation of light-field amplitude control (LAC), a novel approach to two-photon atomic laser-induced fluorescence (LIF), which effectively separates LIF from plasma emissions. We demonstrate this capability by distinguishing between plasma emission and LIF in the afterglow of a nanosecond pulsed discharge in atmospheric pressure oxygen gas. Utilising LAC, we present single-shot 2D maps of ground state atomic oxygen distributions at different delays after discharge. Additionally, we report on the temporal dynamics of ground-state atomic oxygen concentration following the discharge, quickly growing until peaking at 2.8 µs, information that was previously unavailable due to interfering plasma emissions. We have also analysed the consumption of atomic oxygen, presenting a 2D map of consumption dynamics and chemical lifetime. Directly, these results will lead to a better understanding of plasma chemistry in oxygen gas, especially the rapid growth phase, but the adaptation of LAC to general plasma diagnostics will enable the extraction of a whole host of new information through the removal of plasma emission."
+  },
+  "2026-01-01-JG-Sun-CNF": {
+    "key": "Sun2026NH2Imaging",
+    "volume": "285",
+    "article_number": "114739",
+    "license": "by",
+    "abstract": "Direct, time-resolved measurements of the amino radical (NH₂) are critical for understanding plasma-assisted ammonia (NH₃) combustion, in terms of both plasma-accelerated NH₃ decomposition and reduced NOₓ emission, yet such data remain scarce. The current study focuses on the spatiotemporal characteristics of NH₂ using laser-induced fluorescence (LIF) in a quasi-one-dimensional NH₃/air flame subjected to a pin-to-pin nanosecond pulsed discharge (NPD), and comparatively analyzes the plasma effects in both the unburnt and burnt zones. In the unburnt zone for both lean and rich flames, a considerable amount of NH₂ is observed with signal intensities of 3–4 times that in the flame front without plasma, demonstrating the capability of NPD in enhancing NH₃ decomposition. The spatial and temporal dynamics of plasma-produced NH₂ are explored over timescales ranging from hundreds of nanoseconds to milliseconds following a single NPD pulse. The results indicate that NH₂ reaches its peak before 700 ns after the discharge initiation, highlighting the role of plasma kinetics in dissociating NH₃ through electrons, excited nitrogen molecules, and O(¹D). The generated NH₂ subsequently undergoes an exponential decay with a characteristic lifetime of 3–4 μs. This consumption is mainly driven by combustion kinetics, where several diverging pathways are identified as possible reaction routes. Moreover, a “butterfly-like” distribution of plasma-produced NH₂, is characterized by lower signals and faster decay in the center, both of which are attributed to the higher temperature within the center of discharge channel. In the burnt zone, NH₂ is only detected in the rich flame, and decays much faster (∼1.3 μs) compared to the unburnt zone. The unique experimental data of plasma-produced NH₂ provide valuable insights into plasma-assisted NH₃ combustion and deliver critical experimental data for the development and refinement of kinetic models."
+  },
+  "2026-08-27-JG-Sun-PCI": {
+    "key": "Sun2026NHEvolution",
+    "volume": "42",
+    "article_number": "106317",
+    "license": "by",
+    "abstract": "Plasma-assisted ammonia (NH₃) combustion serves as a dual-function technology, enabling both flame stabilization and NOₓ reduction, yet the N-H pathways governing plasma-flame interactions remain poorly understood and experimental data are largely absent. Here, spatiotemporally resolved planar laser-induced fluorescence (PLIF) measurements of NH₃ and NH are applied to a lean premixed laminar NH₃/air flame subjected to a single nanosecond spark discharge pulse. This approach enables direct visualization of plasma-driven NH₃ dissociation and NH formation across both unburnt and burnt regions, spanning temporal scales from nanoseconds to milliseconds. In the unburnt region, NH₃ inside the discharge channel is depleted below the LIF detection limit by 400 ns, accompanied by prompt NH formation with strong spatial correlation, constraining ultrafast NH₃-to-NH conversion pathways. The NH₃-depleted channel subsequently expands over ∼10 μs, revealing a clear transition from plasma-activated to gas-heating-mediated dissociation. In the burnt region, NH₃ is undetectable due to its low concentration, whereas plasma still generates NH, which decays rapidly with an effective lifetime of ∼0.54 μs. These experimentally resolved timescales provide quantitative benchmarks for kinetic modeling and distinguish the relative roles of plasma-activated and thermal processes in nanosecond-discharge-assisted ammonia ignition and combustion."
+  },
+  "2026-09-26-Y-Bao-PCI": {
+    "key": "Bao2026AtomicHydrogen",
+    "volume": "42",
+    "article_number": "106605",
+    "license": "by",
+    "abstract": "Atomic hydrogen is a pivotal radical governing chain-branching kinetics and energy transfer dynamics in hydrogen, ammonia, and hydrocarbon- and oxygenated fueled combustion. For plasma-assisted combustion, the temporal behavior of plasma-produced H-atoms is crucial in revealing the coupled mechanisms of plasma-induced ignition/combustion enhancement kinetics, non-equilibrium energy transfer, and plasma-flame interactions. However, imaging of H-atom distributions remains extremely challenging. Conventional two-photon laser-induced fluorescence (TALIF) of atomic hydrogen requires deep-UV excitation near 205 nm, which sets demands on optics as well as the mitigation of photochemical effects. Furthermore, ultrashort femtosecond laser pulses are required for imaging capabilities; hence, pulse distortion must be kept to a minimum. As these challenges are more prominent in the deep-UV regime, three-photon LIF (3pLIF) at 308 nm is instead employed for H-atom detection in this work. In addition, atomic species imaging remains highly challenging in plasma environments as the strong plasma emission spectrally overlaps and overwhelms the target LIF signal from ground-state atoms, particularly under fuel-lean conditions relevant to PAC. By implementing Light-field Amplitude Control (LAC), the strong plasma-emission interference is effectively suppressed, enabling hydrogen imaging in a nanosecond-discharge-stimulated methane-air flame. A time-resolved discharge-diagnostic approach, with controlled delay between the plasma discharge and 3pLIF imaging, is applied to resolve the temporal evolution of atomic hydrogen in both lean and rich flames at atmospheric pressure. The results show that both the excited and ground-state atomic hydrogen generated by a single nanosecond discharge exhibit significantly longer lifetimes in the lean flame compared to the rich case. This study demonstrates a robust and experimentally accessible diagnostic approach for atomic hydrogen measurements in PAC and delivers a unique dataset for validating plasma-assisted combustion kinetic models."
+  },
+  "2026-10-17-Y-Li-CNF": {
+    "key": "Li2026MixingProcess",
+    "volume": "294",
+    "article_number": "115357"
+  }
+}
