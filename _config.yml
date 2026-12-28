@@ -115,7 +115,7 @@ staticman:
       options:
         format: "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide: false # change to true to hide the RSS feed in the footer
+  hide: true
   path: # blank (default) uses feed.xml
 
 # SEO Related
@@ -161,6 +161,23 @@ exclude:
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - _pages/year-archive.html
+  - _posts/2024-09-14-blog-post-1.md
+  - _posts/2199-01-01-future-post.md
+  - files/Curriculum_Vitae_Jinguo_Sun_20250319.pdf
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - CHANGELOG
   - Capfile
   - config

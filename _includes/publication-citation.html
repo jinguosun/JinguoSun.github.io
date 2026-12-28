@@ -1,0 +1,17 @@
+{%- assign citation_paper = include.paper -%}
+{%- assign citation_details = include.details -%}
+{%- assign citation_title = citation_details.title | default: citation_paper.title -%}
+{%- assign citation_authors = citation_details.authors | default: citation_paper.citation_authors -%}
+{%- assign citation_date_year = citation_paper.date | date: "%Y" -%}
+{%- assign citation_year = citation_paper.publication_year | default: citation_date_year -%}
+{%- for name in citation_authors -%}
+  {%- assign marked_name = name | append: "*" -%}
+  {{ name | escape }}{% if citation_paper.citation contains marked_name %}*{% endif %}{% if forloop.last %}. {% else %}, {% endif %}
+{%- endfor -%}
+{% if citation_paper.category == "conferences" -%}
+  {{ citation_title }}, <i>{{ citation_paper.venue | escape_once }}</i>{% if citation_details.address %}, {{ citation_details.address | escape }}{% endif %}, {{ citation_year }}.
+{%- else -%}
+  {{ citation_title }}. <i>{{ citation_paper.venue | escape_once }}</i>{% if citation_details.language %} (in {{ citation_details.language | escape }}){% endif %}
+  {{ citation_details.volume }}{% if citation_details.issue %}({{ citation_details.issue | replace: "-", "–" }}){% endif %}
+  ({{ citation_year }}), {% if citation_details.article_number %}{{ citation_details.article_number }}{% else %}{{ citation_details.first_page }}–{{ citation_details.last_page }}{% endif %}.
+{%- endif %}

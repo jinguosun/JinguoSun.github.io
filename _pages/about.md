@@ -9,12 +9,10 @@ redirect_from:
 
 My name is Jinguo Sun. I am an Alexander von Humboldt postdoctoral fellow hosted by Reactive Flows and Diagnostics (RSM) at Technische Universität Darmstadt (TUDa), Germany.
 
-I received my bachelor's degree in June 2017 and Ph.D. in June 2022 from the Department of Energy and Power Engineering at Tsinghua University, Beijing, China.
+I received my bachelor's degree from Tsinghua University's Department of Thermal Engineering in July 2017 and my Ph.D. from its Department of Energy and Power Engineering in June 2022.
 
 My current work focuses on
 
 - Plasma-assisted ammonia combustion
 - Non-equilibrium plasma physics
 - Advanced laser diagnostics
-
-<!-- Download CV [here](https://jinguosun.github.io/files/Curriculum_Vitae_Jinguo_Sun_20250319.pdf). -->

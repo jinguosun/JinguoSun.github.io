@@ -3,20 +3,22 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-28"
 redirect_from:
   - /resume
 ---
 
 {% include base_path %}
 
-# Education
+[Download the public CV (PDF)]({{ base_path }}/files/Curriculum_Vitae_Jinguo_Sun_20261228_public.pdf)
 
-- Ph.D., Department of Energy and Power Engineering, Tsinghua University, 2017-2022
-- Visiting Ph.D. in the Institute for Combustion Technology, RWTH Aachen University, 2020-2021
-- B.S. in Thermal Engineering, Tsinghua University, 2013-2017
+## Education
 
-# Research experience
+- Ph.D., Department of Energy and Power Engineering, Tsinghua University, September 2017–June 2022
+  - Visiting Ph.D. student, Institute for Combustion Technology, RWTH Aachen University, December 2019–December 2020
+- B.E., Department of Thermal Engineering, Tsinghua University, September 2013–July 2017
+
+## Research experience
 
 - Sep 2025 -- present: Alexander von Humboldt Postdoctoral Fellow
 
@@ -30,7 +32,7 @@ redirect_from:
   - Research activities: Plasma-assisted ammonia combustion using advanced laser diagnostics
   - Mentor: Docent Andreas Ehn
 
-# Skills
+## Skills
 
 - Chinese (native), English (fluent), German (A1)
 - Design of combustion and plasma facilities
@@ -46,7 +48,7 @@ redirect_from:
   - Combustion and plasma-related software: OpenFOAM, Chemkin, Cantera, COMSOL
   - <i>etc.</i>
 
-# Publications
+## Publications
 
 {% comment %}Jekyll sorts by date within each year. Conference entries use their event year.{% endcomment %}
 {% assign years = site.publications | group_by_exp: "paper", "paper.publication_year | default: paper.date | append: '' | slice: 0, 4" | sort: "name" %}

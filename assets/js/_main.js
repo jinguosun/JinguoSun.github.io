@@ -26,29 +26,34 @@ $(document).ready(function(){
   // init sticky sidebar
   $(".sticky").Stickyfill();
 
+  var $followButton = $(".author__urls-wrapper button");
+  var $authorLinks = $("#author-profile-links");
+
   var stickySideBar = function(){
     const MINIMUM_WIDTH = 1024;
 
     // Adjust if the follow button is shown based upon screen size
     var width = $(window).width();
-    var show = $(".author__urls-wrapper button").length === 0 ? width > MINIMUM_WIDTH : !$(".author__urls-wrapper button").is(":visible");
+    var show = $followButton.length === 0 ? width > MINIMUM_WIDTH : !$followButton.is(":visible");
 
     // Don't show the follow button if there is no content for it
     var count = $('.author__urls.social-icons li').length - $('li[class="author__desktop"]').length;
     if (width <= MINIMUM_WIDTH && count === 0) {
-      $(".author__urls-wrapper button").hide();
+      $followButton.hide();
       show = false;
     }
 
+    $followButton.removeClass("open").attr("aria-expanded", "false");
+    $authorLinks.stop(true, true);
     if (show) {
       // fix
       Stickyfill.rebuild();
       Stickyfill.init();
-      $(".author__urls").show();
+      $authorLinks.show();
     } else {
       // unfix
       Stickyfill.stop();
-      $(".author__urls").hide();
+      $authorLinks.hide();
     }
   };
 
@@ -59,9 +64,14 @@ $(document).ready(function(){
   });
 
   // Follow menu drop down
-  $(".author__urls-wrapper button").on("click", function() {
-    $(".author__urls").fadeToggle("fast", function() {});
-    $(".author__urls-wrapper button").toggleClass("open");
+  $followButton.on("click", function() {
+    var expanded = $(this).attr("aria-expanded") !== "true";
+    $(this).toggleClass("open", expanded).attr("aria-expanded", String(expanded));
+    if (expanded) {
+      $authorLinks.stop(true, true).fadeIn("fast");
+    } else {
+      $authorLinks.stop(true, true).fadeOut("fast");
+    }
   });
 
   // init smooth scroll, this needs to be slightly more than then fixed masthead height

@@ -6,21 +6,11 @@
 {% assign event_year = paper.date | date: "%Y" %}
 {% assign paper_year = paper.publication_year | default: event_year %}
 
-Recommended citation:
+{% assign entry_type = "article" %}
 {% if paper.category == "conferences" %}
   {% assign entry_type = "inproceedings" %}
-  {{ paper.citation }}
-{% else %}
-  {% assign entry_type = "article" %}
-  {% for name in paper_authors -%}
-    {% assign marked_name = name | append: "*" -%}
-    {{ name | escape }}{% if paper.citation contains marked_name %}*{% endif %}{% if forloop.last %}.{% else %}, {% endif %}
-  {%- endfor %}
-  {{ paper_title }}.
-  <i>{{ paper.venue | escape_once }}</i>{% if record.language %} (in {{ record.language | escape }}){% endif %}
-  {{ record.volume }}{% if record.issue %}({{ record.issue | replace: "-", "–" }}){% endif %}
-  ({{ paper_year }}), {% if record.article_number %}{{ record.article_number }}{% else %}{{ record.first_page }}–{{ record.last_page }}{% endif %}.
 {% endif %}
+Recommended citation: {% include publication-citation.html paper=paper details=record %}
 <br />
 {% if paper.paperurl and paper.paperurl != "#" %}
   <a href="{{ paper.paperurl | escape_once }}">{% if paper.paperurl contains "https://doi.org/" %}View article{% else %}Download Paper{% endif %}</a> |

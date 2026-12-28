@@ -39,11 +39,12 @@ function updateNav() {
       // Move the item to the visible list
       $hlinks.children().first().appendTo($vlinks);
       breaks.pop();
+      return updateNav();
     }
 
     // Hide the dropdown btn if hidden list is empty
     if(breaks.length < 1) {
-      $btn.addClass('hidden');
+      $btn.addClass('hidden').removeClass('close').attr('aria-expanded', 'false');
       $hlinks.addClass('hidden');
     }
   }
@@ -65,8 +66,8 @@ $(window).resize(function() {
 });
 
 $btn.on('click', function() {
-  $hlinks.toggleClass('hidden');
-  $(this).toggleClass('close');
+  var expanded = !$hlinks.toggleClass('hidden').hasClass('hidden');
+  $(this).toggleClass('close', expanded).attr('aria-expanded', String(expanded));
 });
 
 updateNav();

@@ -6,10 +6,18 @@
   {% assign teaser = site.teaser %}
 {% endif %}
 
+{% assign item_title = post.title %}
+{% assign cv_publication = nil %}
+{% if post.collection == "publications" %}
+  {% assign publication_id = post.url | split: "/" | last %}
+  {% assign cv_publication = site.data.publication_details[publication_id] %}
+  {% assign item_title = cv_publication.title | default: post.title %}
+{% endif %}
+
 {% if post.id %}
-  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
+  {% assign title = item_title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
-  {% assign title = post.title %}
+  {% assign title = item_title %}
 {% endif %}
 
 <div class="{{ include.type | default: "list" }}__item">
@@ -36,7 +44,11 @@
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p> {% endif %}
+    {% if cv_publication.key %}
+      <p class="archive__item-excerpt" itemprop="description">{% include publication-citation.html paper=post details=cv_publication %}</p>
+    {% elsif post.venue %}
+      <p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p>
+    {% endif %}
     </li>
  </article>
 </div>
