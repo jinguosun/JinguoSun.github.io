@@ -10,7 +10,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download the public CV (PDF)]({{ base_path }}/files/Curriculum_Vitae_Jinguo_Sun_20261228_public.pdf)
+[Download the full CV (PDF)]({{ base_path }}/files/Curriculum_Vitae_Jinguo_Sun_20261228.pdf)
 
 ## Education
 
