@@ -10,8 +10,6 @@ redirect_from:
 
 {% include base_path %}
 
-[Download the full CV (PDF)]({{ base_path }}/files/Curriculum_Vitae_Jinguo_Sun_20261228.pdf)
-
 ## Education
 
 - Ph.D., Department of Energy and Power Engineering, Tsinghua University, September 2017–June 2022
