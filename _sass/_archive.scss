@@ -57,6 +57,28 @@
   }
 }
 
+a.publication-highlight {
+  display: inline-block;
+  margin-left: 0.3em;
+  padding: 0.1em 0.5em;
+  border: 1px solid #e8ad94;
+  border-radius: $border-radius;
+  background-color: #fff6f0;
+  font-size: 0.875em;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+
+  &, &:visited {
+    color: #b23613;
+  }
+
+  &:hover, &:focus {
+    border-color: currentColor;
+    text-decoration: underline;
+  }
+}
+
 .archive__item-excerpt {
   margin-top: 0;
   font-size: $type-size-6;

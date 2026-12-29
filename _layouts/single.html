@@ -47,7 +47,7 @@ layout: default
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.venue and page.publication_year %}
-          <p>Published in <i>{{ page.venue }}</i>, {{ page.publication_year }} </p>
+          <p>Published in <i>{{ page.venue }}</i>, {{ page.publication_year }} {% include publication-highlight.html highlight=publication.highlight %}</p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -61,21 +61,15 @@ layout: default
 
         {% if page.collection == "publications" and publication.abstract %}
           <h2>Abstract</h2>
-          <p itemprop="abstract">{{ publication.abstract | escape }}</p>
-          <p class="page__meta">
-            <a href="{{ page.paperurl | escape_once }}">Original abstract</a> by the authors listed below.
-            <a rel="license" href="https://creativecommons.org/licenses/{{ publication.license }}/4.0/">CC {{ publication.license | upcase }} 4.0</a>
-          </p>
-        {% elsif page.collection == "publications" and publication.summary %}
-          {% if publication.summary.topic_only %}
-            <h2>Research topic</h2>
-          {% else %}
-            <h2>Abstract summary</h2>
+          <p itemprop="abstract">{{ publication.abstract | escape | replace: '&lt;sub&gt;', '<sub>' | replace: '&lt;/sub&gt;', '</sub>' }}</p>
+          {% if page.paperurl and page.paperurl != "#" %}
+            <p class="page__meta">
+              <a href="{{ page.paperurl | escape_once }}">Original abstract</a> by the authors listed below.
+              {% if publication.license %}
+                <a rel="license" href="https://creativecommons.org/licenses/{{ publication.license }}/4.0/">CC {{ publication.license | upcase }} 4.0</a>
+              {% endif %}
+            </p>
           {% endif %}
-          <p itemprop="description">{{ publication.summary.text | escape }}</p>
-          <p class="page__meta">
-            <a href="{{ publication.summary.source | escape_once }}">{{ publication.summary.source_label | default: "Publication source" | escape }}</a>
-          </p>
         {% endif %}
 
         {% if page.collection == "publications" and publication.key %}

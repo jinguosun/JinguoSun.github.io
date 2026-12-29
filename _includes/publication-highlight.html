@@ -1,0 +1,3 @@
+{%- if include.highlight -%}
+  <a class="publication-highlight" href="{{ include.highlight.url | escape_once }}">{{ include.highlight.label | escape }} <span aria-hidden="true">↗</span></a>
+{%- endif -%}
