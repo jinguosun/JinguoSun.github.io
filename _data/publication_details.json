@@ -1,6 +1,12 @@
 {
   "2019-07-01-JG-Sun-12ASPACC": {
     "key": "Sun2019SwirlDynamics",
+    "summary": {
+      "text": "This conference paper uses large-eddy simulation to study the response of premixed swirl flames to periodic changes in the flow.",
+      "source": "https://orcid.org/0000-0001-7932-4670",
+      "source_label": "ORCID publication record",
+      "topic_only": true
+    },
     "authors": [
       "Jinguo Sun",
       "Wei Cui",
@@ -10,6 +16,10 @@
   },
   "2020-09-15-JG-Sun-PCI": {
     "key": "Sun2021HeatFlux",
+    "summary": {
+      "text": "Wall heat loss and inlet pulsations were varied in premixed stagnation flames. At a fixed equivalence ratio, reducing heat loss allowed steady flames to withstand more stretch before extinction. In the unsteady simulations, the flame front lagged the inlet velocity, producing a transient overshoot in local stretch.",
+      "source": "https://doi.org/10.1016/j.proci.2020.06.316"
+    },
     "volume": "38",
     "issue": "2",
     "first_page": "2305",
@@ -17,6 +27,10 @@
   },
   "2020-09-21-JG-Sun-PCI": {
     "key": "Sun2021GlidingArc",
+    "summary": {
+      "text": "OH fluorescence and particle image velocimetry tracked premixed methane–air swirl flames during imposed flow oscillations. A gliding arc broadened the inner recirculation zone and sustained combustion at leaner conditions. The extension of the lean blowout limit was greater in the pulsating flames than in the steady-flow cases.",
+      "source": "https://doi.org/10.1016/j.proci.2020.06.223"
+    },
     "volume": "38",
     "issue": "4",
     "first_page": "6733",
@@ -24,11 +38,21 @@
   },
   "2021-05-19-Y-Tang-CNF": {
     "key": "Tang2021Flammability",
+    "summary": {
+      "text": "Alternating-current gliding arcs extended the lean operating range of premixed swirl flames in confined and unconfined configurations. OH fluorescence revealed how confinement changed the approach to blowoff. Infrared imaging showed flame kernels forming near the arc, supporting repeated local ignition as a mechanism for stabilization.",
+      "source": "https://doi.org/10.1016/j.combustflame.2021.111483"
+    },
     "volume": "231",
     "article_number": "111483"
   },
   "2021-12-05-H-Wu-13ASPACC": {
     "key": "Wu2021FlowPulsations",
+    "summary": {
+      "text": "This conference paper considers whether plasma can stabilize premixed swirl flames subjected to flow pulsations.",
+      "source": "https://www.ku.ac.ae/khalifa-university-kaust-and-saudi-arabian-section-of-combustion-institute-jointly-host-13th-asia-pacific-conference-in-abu-dhabi",
+      "source_label": "Conference host",
+      "topic_only": true
+    },
     "authors": [
       "Hu Wu",
       "Jinguo Sun",
@@ -41,6 +65,10 @@
   },
   "2022-01-25-YP-Yang-EF": {
     "key": "Yang2022MixingStrategy",
+    "summary": {
+      "text": "The experiments compared fuel and air injection strategies in a tangential swirl burner. A central ammonia jet and surrounding tangential methane jets lowered NOₓ under the tested lean conditions. NH₂* chemiluminescence and chemical reactor network calculations supported a role for ammonia-derived radicals in consuming NOₓ.",
+      "source": "https://doi.org/10.1021/acs.energyfuels.1c04004"
+    },
     "title": "Reducing NO<sub>x</sub> emission of swirl-stabilized ammonia/methane tubular flames through a fuel-oxidizer mixing strategy",
     "volume": "36",
     "issue": "4",
@@ -49,6 +77,10 @@
   },
   "2022-07-14-JG-Sun-EF": {
     "key": "Sun2022SwirlCombustor",
+    "summary": {
+      "text": "A gliding arc sustained premixed ammonia–methane swirl flames at leaner conditions. Simultaneous OH fluorescence imaging and velocity measurements linked the improved stability to a larger inner recirculation zone. The plasma slightly increased NOₓ at lower ammonia fractions and reduced it at higher fractions.",
+      "source": "https://doi.org/10.1021/acs.energyfuels.2c01217"
+    },
     "volume": "36",
     "issue": "15",
     "first_page": "8520",
@@ -56,6 +88,10 @@
   },
   "2022-07-27-JG-Sun-EF": {
     "key": "Sun2022InletPulsation",
+    "summary": {
+      "text": "Flow and flame measurements, together with large-eddy simulations, examined how pulsing the air inlet led to extinction. The analysis associated flame loss with high local stretch and weakened heat release. Microsecond pulsed discharges aided reignition and extended lean stability at suitable delays relative to the flow oscillation.",
+      "source": "https://doi.org/10.1016/j.fuel.2022.125372"
+    },
     "authors": [
       "Jinguo Sun",
       "Wei Cui",
@@ -68,6 +104,11 @@
   },
   "2022-08-01-JG-Sun-JET": {
     "key": "Sun2022SwirlFlames",
+    "summary": {
+      "text": "The study examined how gliding-arc plasma affects premixed methane–ammonia swirl flames in confined and unconfined configurations. The discharge extended lean operation in both geometries and reduced NOₓ under the reported conditions. NH₂* chemiluminescence was used to investigate the change in emissions.",
+      "source": "https://orcid.org/0000-0001-7932-4670",
+      "source_label": "ORCID publication record"
+    },
     "volume": "43",
     "issue": "8",
     "first_page": "2234",
@@ -83,6 +124,11 @@
   },
   "2023-05-21-J-Ravelid-25ISPC": {
     "key": "Ravelid2023AtomicOxygen",
+    "summary": {
+      "text": "Two-photon planar laser-induced fluorescence mapped atomic oxygen after nanosecond discharges in pure oxygen. Varying the delay between the discharge and the laser revealed how the oxygen distribution evolved. The authors demonstrated single-shot imaging with a method that reduced interference from plasma emission.",
+      "source": "https://www.ispc-conference.org/ispcproc/ispc25/pdf/POS-4-120.pdf",
+      "source_label": "Conference paper"
+    },
     "authors": [
       "Jonas Ravelid",
       "Jinguo Sun",
@@ -95,6 +141,11 @@
   },
   "2023-05-21-JG-Sun-25ISPC": {
     "key": "Sun2023EmissionSpectroscopy",
+    "summary": {
+      "text": "Time-resolved emission spectra characterized nanosecond pulsed discharges in ammonia–air flames at atmospheric pressure. The spectra distinguished features of the unassisted flame from those produced by the discharge. The spatial pattern of Hα emission helped assess the discharge chemistry in the reacting flow.",
+      "source": "https://www.ispc-conference.org/ispcproc/ispc25/pdf/2-P-310.pdf",
+      "source_label": "Conference paper"
+    },
     "authors": [
       "Jinguo Sun",
       "Yupan Bao",
@@ -134,6 +185,10 @@
   },
   "2024-07-23-YP-Li-CNF": {
     "key": "Li2024DualAnnularBurner",
+    "summary": {
+      "text": "Experiments in a dual-annular bluff-body burner mapped lean and rich blowout limits for ammonia–methane flames as swirl and fuel–air staging varied. Increasing the primary equivalence ratio lowered measured NOₓ under the tested conditions. The authors identified fuel separation between the streams as a possible route to further emissions reductions.",
+      "source": "https://doi.org/10.1016/j.combustflame.2024.113606"
+    },
     "volume": "268",
     "article_number": "113606"
   },
@@ -222,6 +277,10 @@
   },
   "2026-10-17-Y-Li-CNF": {
     "key": "Li2026MixingProcess",
+    "summary": {
+      "text": "The authors compared large-eddy simulations with chemiluminescence measurements to study methane staging in a dual-annular ammonia–methane burner. With a lean primary stream, moving more methane to the secondary stream increased the separation of fuel carbon and nitrogen. In the simulations, this separation was associated with lower HCN and NO concentrations.",
+      "source": "https://doi.org/10.1016/j.combustflame.2026.115357"
+    },
     "volume": "294",
     "article_number": "115357"
   }

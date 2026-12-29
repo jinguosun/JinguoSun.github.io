@@ -66,6 +66,16 @@ layout: default
             <a href="{{ page.paperurl | escape_once }}">Original abstract</a> by the authors listed below.
             <a rel="license" href="https://creativecommons.org/licenses/{{ publication.license }}/4.0/">CC {{ publication.license | upcase }} 4.0</a>
           </p>
+        {% elsif page.collection == "publications" and publication.summary %}
+          {% if publication.summary.topic_only %}
+            <h2>Research topic</h2>
+          {% else %}
+            <h2>Abstract summary</h2>
+          {% endif %}
+          <p itemprop="description">{{ publication.summary.text | escape }}</p>
+          <p class="page__meta">
+            <a href="{{ publication.summary.source | escape_once }}">{{ publication.summary.source_label | default: "Publication source" | escape }}</a>
+          </p>
         {% endif %}
 
         {% if page.collection == "publications" and publication.key %}
