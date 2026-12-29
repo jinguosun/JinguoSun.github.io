@@ -46,6 +46,10 @@
   },
   "2022-01-25-YP-Yang-EF": {
     "key": "Yang2022MixingStrategy",
+    "highlight": {
+      "label": "Cover",
+      "url": "https://pubs.acs.org/enfuem/issue/36/4"
+    },
     "abstract": "Ammonia as a fuel can be a carbon-free and long-duration scalable hydrogen energy carrier. In the carbon-neutral power system, co-firing ammonia with natural gas is a promising technique for flexible operations of gas turbines and gas-fired boilers. However, the NOₓ propensity of ammonia/methane flames is a severe problem under global fuel-lean conditions. This work has investigated the NOₓ performance of various fuel-oxidizer mixing strategies on a tangential swirl burner. We propose a new ammonia co-combustion technology with a central ammonia jet surrounded by a group of separately tangential swirl methane jets. The NOₓ emissions can be reduced to about 1000 ppm under lean combustion conditions (global Φ = 0.5–0.9) when the ammonia blending ratio (E<sub>NH₃</sub>, in terms of input energy) is 20% (corresponding to the ammonia molar fraction x<sub>NH₃</sub> as 0.41). Regarding the NOₓ emissions and ammonia slip at the tube exit, such a strategy outperforms other feed modes for a wide range of ammonia blending ratios (E<sub>NH₃</sub> up to 0.3 and x<sub>NH₃</sub> up to 0.52) and equivalence ratios (Φ ranging from 0.5 to 1.1). The variations of emitted NOₓ with the total flow rate and the axial position of ammonia injection were also studied. Combining measurements of gaseous temperature, composition, and NH₂* chemiluminescence, we demonstrated the massive formation of NH₂ radicals in the central high-temperature ammonia-rich zone. A model involving the chemical reaction network was developed and validated against the experiments. It provides further evidence for the role of NH₂ radicals in reducing NOₓ emission.",
     "title": "Reducing NO<sub>x</sub> emission of swirl-stabilized ammonia/methane tubular flames through a fuel-oxidizer mixing strategy",
     "volume": "36",
